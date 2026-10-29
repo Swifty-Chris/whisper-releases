@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "models": [
+    {
+      "id": "openai/whisper-large-v3-turbo",
+      "name": "Whisper Turbo",
+      "kind": "transcription"
+    },
+    {
+      "id": "google/gemini-2.5-flash-lite",
+      "name": "Gemini 2.5 Flash Lite",
+      "kind": "audioChat"
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-preview",
+      "name": "Gemini 3.1 Flash Lite",
+      "kind": "audioChat"
+    },
+    {
+      "id": "google/gemini-3-flash-preview",
+      "name": "Gemini 3 Flash",
+      "kind": "audioChat"
+    }
+  ],
+  "transcription": [
+    "openai/whisper-large-v3-turbo",
+    "google/gemini-2.5-flash-lite",
+    "google/gemini-3.1-flash-lite-preview",
+    "google/gemini-3-flash-preview"
+  ],
+  "processing": [
+    "google/gemini-2.5-flash-lite",
+    "google/gemini-3.1-flash-lite-preview",
+    "google/gemini-3-flash-preview"
+  ],
+  "retired": []
+}

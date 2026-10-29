@@ -6,6 +6,18 @@
         <description>Neueste WhisperApp-Updates</description>
         <language>de</language>
         <item>
+            <title>Version 1.3.0</title>
+            <pubDate>Thu, 29 Oct 2026 16:18:25 +0100</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/Swifty-Chris/whisper-releases/releases/download/v1.3.0/Whisper-1.3.0.zip"
+                length="2518521"
+                type="application/octet-stream"
+                sparkle:edSignature="659zP6ugYx6zVg1JTm3qg4qhNlQxaTp/fCDcNwlBPCaE67qGtdsBYueJgDgMqTQJZ2USETrWF4y2J/9eMYSKDA==" />
+        </item>
+        <item>
             <title>Version 1.2.0</title>
             <pubDate>Sat, 10 Oct 2026 11:49:28 +0200</pubDate>
             <sparkle:version>34</sparkle:version>
