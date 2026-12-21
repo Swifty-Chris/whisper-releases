@@ -2,7 +2,7 @@
 
 Diktieren auf dem Mac: Whisper sitzt in der Menüleiste und fügt deine gesprochenen Worte ins aktive Textfeld ein.
 
-[Whisper 1.3.0 herunterladen](https://github.com/Swifty-Chris/whisper-releases/releases/download/v1.3.0/Whisper-1.3.0.dmg)
+[Whisper 1.4.0 herunterladen](https://github.com/Swifty-Chris/whisper-releases/releases/download/v1.4.0/Whisper-1.4.0.dmg)
 
 ## Installation
 
@@ -14,6 +14,6 @@ Die Startanleitung lässt sich über „Beim Start anzeigen“ ausschalten. Unte
 
 **Voraussetzungen:** macOS 14 oder neuer, Intel oder Apple Silicon, eigener OpenRouter-Zugang. App und DMG sind mit Developer ID signiert und von Apple notarisiert.
 
-Whisper Turbo übernimmt reine Transkription; Gemini ist auswählbar und verarbeitet Plus sowie eigene Stile mit Prompt. Die Modellwahl und Einfügeart stehen unter Einstellungen → Anpassen. Fertige Texte findest du über das Mikrofon-Symbol im Verlauf wieder.
+Whisper Turbo übernimmt reine Transkription; Gemini ist auswählbar und verarbeitet Plus sowie eigene Stile mit Prompt. Die Modellwahl und Einfügeart stehen unter Einstellungen → Anpassen. Den letzten Text kopierst du mit Control + Option + C oder über den ersten Punkt im Menü, ältere Texte über den Verlauf.
 
 Bestehende Nutzer können im App-Menü „Auf Updates prüfen…“ wählen. Die App verwendet `appcast.xml` für Updates und `model-policy.json` für aktuelle Modell-Empfehlungen. Der Quellcode liegt in einem separaten privaten Repository.
